@@ -1,0 +1,13 @@
+{
+  "name": "garpitx-anime-local",
+  "version": "4.0.0",
+  "private": true,
+  "description": "GARPITX ANIME cinematic anime discovery platform with resilient AniList API proxy and hardened Node.js server",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

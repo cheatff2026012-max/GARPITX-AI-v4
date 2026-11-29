@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: garpitx-anime
+    runtime: docker
+    plan: starter
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /var/data
+      - key: AUTO_BAN_MINUTES
+        value: "30"
+    disk:
+      name: garpitx-anime-data
+      mountPath: /var/data
+      sizeGB: 1

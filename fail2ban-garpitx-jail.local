@@ -1,0 +1,10 @@
+# Merge into /etc/fail2ban/jail.local after adjusting logpath.
+[garpitx]
+enabled = true
+filter = garpitx
+logpath = /opt/garpitx/data/security.log
+backend = auto
+maxretry = 1
+findtime = 60
+bantime = 3600
+action = %(action_)s
